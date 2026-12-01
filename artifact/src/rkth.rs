@@ -13,20 +13,20 @@ use serde::Serialize;
 
 const CA_LIST: [(&str, &str); 13] = [
     (
-        "8f0cbe3a97c472338679b5119c90b7587d141851329cde5d5135a3a56352ba96",
-        "production-metro-rot",
-    ),
-    (
-        "9ec2611280aecfd3b59c2db5d62a191a4e1072002300fef3c724f61bfd9cec16",
-        "production-observer-rot",
-    ),
-    (
         "f62eb434dd27302521d12958a7c3c18c69f6e0239361654f0a09e5cc554e0fab",
         "production-cosmo-rot",
     ),
     (
         "5796ee3433f840519c3bcde73e19ee82ccb6af3857eddaabb928b8d9726d93c0",
         "production-gimlet-rot",
+    ),
+    (
+        "8f0cbe3a97c472338679b5119c90b7587d141851329cde5d5135a3a56352ba96",
+        "production-metro-rot",
+    ),
+    (
+        "9ec2611280aecfd3b59c2db5d62a191a4e1072002300fef3c724f61bfd9cec16",
+        "production-observer-rot",
     ),
     (
         "31942f8d53dc908c5cb338bdcecb204785fa87834e8b18f706fc972a42886c8b",
@@ -41,16 +41,16 @@ const CA_LIST: [(&str, &str); 13] = [
         "staging-cosmo-rot",
     ),
     (
+        "11594bb5548a757e918e6fe056e2ad9e084297c9555417a025d8788eacf55daf",
+        "staging-gimlet-rot",
+    ),
+    (
         "55944706448b6e2302395b6eac93da514586824025b22b46e33c2c3f90d12bfd",
         "staging-metro-rot",
     ),
     (
         "ff811321e587bd3e0749d8fd85e3e8c3bea5d623d87e1d0752c829aea7eb4108",
         "staging-observer-rot",
-    ),
-    (
-        "11594bb5548a757e918e6fe056e2ad9e084297c9555417a025d8788eacf55daf",
-        "staging-gimlet-rot",
     ),
     (
         "f592d8f109b81881221eed5af6438abad9b5df8c220b9129c03763e7e10b22c7",
