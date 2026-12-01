@@ -11,7 +11,16 @@ use byte_wrapper::HexArray;
 use serde::Deserialize;
 use serde::Serialize;
 
-const CA_LIST: [(&str, &str); 9] = [
+const CA_LIST: [(&str, &str); 13] = [
+    (
+        "8f0cbe3a97c472338679b5119c90b7587d141851329cde5d5135a3a56352ba96",
+        "production-metro-rot",
+    ),
+
+    (
+        "9ec2611280aecfd3b59c2db5d62a191a4e1072002300fef3c724f61bfd9cec16",
+        "production-observer-rot",
+    ),
     (
         "f62eb434dd27302521d12958a7c3c18c69f6e0239361654f0a09e5cc554e0fab",
         "production-cosmo-rot",
@@ -31,6 +40,14 @@ const CA_LIST: [(&str, &str); 9] = [
     (
         "855a51518d13dd696a8102a5b2436bb2e8c39a6c0102909fce0a32adc6b76fb4",
         "staging-cosmo-rot",
+    ),
+    (
+        "55944706448b6e2302395b6eac93da514586824025b22b46e33c2c3f90d12bfd",
+        "staging-metro-rot",
+    ),
+    (
+        "ff811321e587bd3e0749d8fd85e3e8c3bea5d623d87e1d0752c829aea7eb4108",
+        "staging-observer-rot",
     ),
     (
         "11594bb5548a757e918e6fe056e2ad9e084297c9555417a025d8788eacf55daf",
