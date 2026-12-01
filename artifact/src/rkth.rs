@@ -16,7 +16,6 @@ const CA_LIST: [(&str, &str); 13] = [
         "8f0cbe3a97c472338679b5119c90b7587d141851329cde5d5135a3a56352ba96",
         "production-metro-rot",
     ),
-
     (
         "9ec2611280aecfd3b59c2db5d62a191a4e1072002300fef3c724f61bfd9cec16",
         "production-observer-rot",
