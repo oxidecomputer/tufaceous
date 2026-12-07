@@ -110,7 +110,6 @@ impl Input<BytesSource> {
 mod tests {
     use camino::Utf8Path;
     use futures_util::TryStreamExt;
-    use futures_util::pin_mut;
 
     use crate::edit::guess::GuessInput;
     use crate::edit::input::Input;
@@ -132,7 +131,7 @@ mod tests {
         // incomplete read.
         let file_start = {
             let stream = source.stream();
-            pin_mut!(stream);
+            let mut stream = std::pin::pin!(stream);
             stream.try_next().await?.unwrap().split_to(TRUNCATE_LEN)
         };
         let input =
