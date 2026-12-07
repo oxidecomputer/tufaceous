@@ -10,7 +10,6 @@ use camino::Utf8PathBuf;
 use digest_io::IoWrapper;
 use futures_util::Stream;
 use futures_util::TryStreamExt;
-use futures_util::pin_mut;
 use sha2::Digest;
 use sha2::Sha256;
 use slog::Logger;
@@ -251,7 +250,7 @@ impl RepositoryLoader {
     where
         E: std::error::Error + Send + Sync + 'static,
     {
-        pin_mut!(stream);
+        let mut stream = std::pin::pin!(stream);
         let file =
             camino_tempfile::tempfile().map_err(ErrorKind::CreateTempFile)?;
         let mut file = tokio::fs::File::from(file);

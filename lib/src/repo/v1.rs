@@ -19,7 +19,6 @@ use camino::Utf8PathBuf;
 use flate2::bufread::GzDecoder;
 use futures_util::Stream;
 use futures_util::TryStreamExt;
-use futures_util::pin_mut;
 use hubtools::Caboose;
 use hubtools::RawHubrisArchive;
 use rawzip::FileReader;
@@ -393,7 +392,7 @@ impl CompositeArtifact {
             read_target(tuf_repo, &target_name).await?.ok_or_else(|| {
                 ErrorKind::TargetNotFound { target_name: target_name.clone() }
             })?;
-        pin_mut!(stream);
+        let mut stream = std::pin::pin!(stream);
 
         let (tx, rx) = mpsc::channel(1);
         let target_name_clone = target_name.clone();
